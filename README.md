@@ -83,3 +83,4 @@ ID 5: Included (Matches all three rules: type == 'credit', category == 'electron
 Endpoint: GET /api/rules
 
 Output: Returns the current list of active rules stored in memory.
+
